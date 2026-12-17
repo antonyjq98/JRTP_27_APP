@@ -7,3 +7,5 @@ int a=30;
 int c=a+b;
 String name="venkatesh";
 String gender="Male";
+int d=40;
+int e=50;
