@@ -5,3 +5,5 @@ int b=20;
 int a=30;
 
 int c=a+b;
+String name="venkatesh";
+String gender="Male";
