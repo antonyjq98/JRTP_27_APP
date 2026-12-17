@@ -3,3 +3,5 @@ String name="ashokit";
 
 int b=20;
 int a=30;
+
+int c=a+b;
